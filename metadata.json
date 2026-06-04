@@ -1,0 +1,6 @@
+{
+  "name": "Junior Tennis Coach",
+  "description": "An interactive smart training companion for junior tennis players and parents to track progress, upload swings, receive AI analysis, and practice prescribed drills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

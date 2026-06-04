@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-court-bg: #E8E2D2;
+  --color-court-card: #FCFAF4;
+  --color-court-cardAlt: #F3EFE3;
+  --color-court-ink: #1B2A20;
+  --color-court-inkSoft: #4F5C52;
+  --color-court-inkFaint: #8B9189;
+  --color-court-border: rgba(27,42,32,0.10);
+  --color-court-brand: #235E43;
+  --color-court-brandDeep: #1A4A34;
+  --color-court-accent: #D9603A;
+  --color-court-accentSoft: rgba(217,96,58,0.12);
+  --color-court-lime: #C2DE4F;
+  --color-court-limeInk: #27340A;
+  --color-court-good: #2E7D52;
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Hanken Grotesk", sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-court-bg);
+  color: var(--color-court-ink);
+}
+
